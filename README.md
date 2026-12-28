@@ -4,7 +4,7 @@ Software engineer and SRE in France.
 
 I build backend and platform tools, and I contribute to open source projects that other people already run: Swarm Bee, Beekeeper, and Kubeflow.
 
-The work I care about is simple to describe. Stop the expensive mistake before it happens. Show evidence when a system is sick. Keep the computer useful while you fix the small thing in front of you.
+The work I care about is simple to describe. Stop the expensive mistake before it happens. Show evidence when a cluster is failing. Keep the computer useful while you fix the small thing in front of you.
 
 ## open source
 
