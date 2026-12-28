@@ -20,12 +20,21 @@ var akrem = Profile{
 }
 ```
 
-I build backend and platform tools, and I contribute to Swarm Bee, Beekeeper, and Kubeflow.
+I build backend and platform tools, and I contribute to Swarm and Kubeflow.
 
 ## open source
 
 - [ethersphere/bee](https://github.com/ethersphere/bee): retrieval errors, tag listing, feed reads, ENS resolution, logging, flaky tests
 - [ethersphere/beekeeper](https://github.com/ethersphere/beekeeper): AutoTLS, feed metrics, CI linting, check retries
+- [ethersphere/beelocal](https://github.com/ethersphere/beelocal): local AutoTLS cluster, Pebble, p2p-forge, registry port
+- [ethersphere/envelope](https://github.com/ethersphere/envelope): request and node metrics, CI, docs and logs
+- [ethersphere/SWIPs](https://github.com/ethersphere/SWIPs): Bee diet proposal, review of Bee diet errors
+- [ethersphere/bee-scripts](https://github.com/ethersphere/bee-scripts): review of Bee debug and monitor scripts
+- [ethersphere/beekeeper-config](https://github.com/ethersphere/beekeeper-config): review of cluster config split
+- [ethersphere/node-funder](https://github.com/ethersphere/node-funder): reviews of Go bump and Beekeeper library note
+- [ethersphere/swarm-cli](https://github.com/ethersphere/swarm-cli): status error when chequebook is disabled
+- [ethersphere/ethswarm-nextjs](https://github.com/ethersphere/ethswarm-nextjs): gateway button and 404 link reports
+- [ethersphere/swarm-accelerator](https://github.com/ethersphere/swarm-accelerator): Swarm Meet and Swarm Social Media ideas
 
 Talk: [Open Source Contributions that Matter](https://ocgroups.dev/cncf/group/cloud-native-tunis/event/thyvcsj), Cloud Native Tunis, 26 May 2026.
 
