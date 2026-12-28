@@ -15,8 +15,8 @@ var akrem = Profile{
 	Name:     "Akrem Chabchoub",
 	Title:    "Software Engineer / SRE",
 	Location: "France",
-	Work:     "Forward Deployed Engineer at Solar Punk",
-	Focus:    []string{"Go", "Kubernetes", "libp2p", "open source"},
+	Work:     "Software / SRE at Solarpunk",
+	Focus:    []string{"SRE"},
 }
 ```
 
