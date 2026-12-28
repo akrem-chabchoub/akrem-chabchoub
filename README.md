@@ -26,7 +26,6 @@ I build backend and platform tools, and I contribute to Swarm Bee, Beekeeper, an
 
 - [ethersphere/bee](https://github.com/ethersphere/bee): retrieval errors, tag listing, feed reads, ENS resolution, logging, flaky tests
 - [ethersphere/beekeeper](https://github.com/ethersphere/beekeeper): AutoTLS, feed metrics, CI linting, check retries
-- [kubeflow/notebooks](https://github.com/kubeflow/notebooks): [workspace listing JSON](https://github.com/kubeflow/notebooks/pull/134), [WorkspaceKind samples](https://github.com/kubeflow/notebooks/pull/906), [WSK listvalues API](https://github.com/kubeflow/notebooks/pull/972)
 
 Talk: [Open Source Contributions that Matter](https://ocgroups.dev/cncf/group/cloud-native-tunis/event/thyvcsj), Cloud Native Tunis, 26 May 2026.
 
